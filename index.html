@@ -121,7 +121,18 @@
         <p>Playing "Right Now" at Oneiro Festival</p>
       </div>
     </article>
+<article class="support-card support-photo-card soulfire-card">
+  <video class="support-video" muted playsinline preload="auto">
+    <source src="Videos/soulfire.mp4" type="video/mp4">
+  </video>
 
+  <div class="support-overlay"></div>
+
+  <div class="support-content">
+    <h3>Jean Pierre B2B Jesse Calosso</h3>
+    <p>Playing "Right Now" at Soulfire, Colombia</p>
+  </div>
+</article>
 
    <article class="support-card support-photo-card francis-card">
     <video class="support-video" muted playsinline preload="auto">
@@ -315,6 +326,7 @@
 
     <div class="played-at-row played-at-row-1">
         <div class="played-at-row-track">
+            <span class="level-1">CHILITASTE</span>
             <span class="level-1">CLUB LA FERIA</span>
             <span class="level-1">GROOVE &amp; FLAVOR</span>
             <span class="level-1">BOSQUE LUZ</span>
@@ -323,6 +335,7 @@
             <span class="level-1">UNO AL MES</span>
             <span class="level-1">SENSATION WHITE</span>
 
+            <span class="level-1" aria-hidden="true">CHILITASTE</span>
             <span class="level-1" aria-hidden="true">CLUB LA FERIA</span>
             <span class="level-1" aria-hidden="true">GROOVE &amp; FLAVOR</span>
             <span class="level-1" aria-hidden="true">BOSQUE LUZ</span>
@@ -392,6 +405,22 @@
 
     <div class="featured-shows">
 
+        <!-- CHILITASTE -->
+<div class="featured-show">
+    <h3>CHILITASTE</h3>
+
+    <div class="featured-show-media">
+        <div class="featured-stage-photo">
+            <img src="on-stage/chilitaste.jpg" alt="Geroi at Chilitaste">
+        </div>
+
+        <div class="featured-stage-video">
+            <video muted loop playsinline preload="metadata" controls poster="on-stage/chilitaste-cover.png">
+                <source src="on-stage/chilitaste.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</div>
         <!-- LA FERIA -->
         <div class="featured-show">
             <h3>LA FERIA</h3>
@@ -722,7 +751,7 @@ window.addEventListener('scroll', () => {
 
     const position = listenNumber.getBoundingClientRect();
 
-    if (position.top <= window.innerHeight) {
+    if (position.top <= 120) {
         supportsSection.querySelectorAll('video').forEach((video) => {
             video.pause();
         });

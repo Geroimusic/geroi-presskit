@@ -365,6 +365,9 @@ max-width: none;
 .daniel-card {
   --card-image: url("Images/daniel-orpi.PNG");
 }
+.soulfire-card {
+  --card-image: url("Images/soulfire.png");
+}
 .francis-card {
     --card-image: url("Images/francis-geroi.PNG");
 }
@@ -1716,5 +1719,32 @@ body {
                 rgba(0,0,0,0.58)
             ),
             url("bg.jpg") center center / cover fixed no-repeat !important;
+    }
+}
+/* CHILITASTE + LA FERIA - FORMATO CUADRADO */
+
+@media (min-width: 901px) {
+    .featured-shows > .featured-show:nth-child(-n+2) .featured-stage-photo,
+    .featured-shows > .featured-show:nth-child(-n+2) .featured-stage-video {
+        aspect-ratio: 1 / 1;
+        height: auto;
+        overflow: hidden;
+        background: #000;
+    }
+
+    .featured-shows > .featured-show:nth-child(-n+2) img,
+    .featured-shows > .featured-show:nth-child(-n+2) video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+/* CHILITASTE + LA FERIA - ENCUADRE UNIFORME */
+
+@media (min-width: 901px) {
+    .featured-shows > .featured-show:nth-child(-n+2) img,
+    .featured-shows > .featured-show:nth-child(-n+2) video {
+        object-fit: cover;
+        object-position: center 65%;
     }
 }
